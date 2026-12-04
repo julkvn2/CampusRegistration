@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Campus Event Registration</string>
+    <string name="event_title">Campus Event Registration</string>
+    <string name="full_name">Full name</string>
+    <string name="name_hint">Enter your full name</string>
+    <string name="register">Register</string>
+    <string name="name_required">Enter your full name to continue.</string>
+    <string name="registration_success">Registration complete, %1$s.</string>
+</resources>
